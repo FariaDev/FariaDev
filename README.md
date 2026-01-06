@@ -1,7 +1,7 @@
 # Olá! 👋 Sou o Lucas Faria (@FariaDev)
 
 <p align="left">
-  Um estudante e desenvolvedor de 17 anos do Brasil, apaixonado por resolver problemas com código e explorar a interseção entre tecnologia e a mente humana.
+  Um estudante e desenvolvedor de 18 anos do Brasil, apaixonado por resolver problemas com código e explorar a interseção entre tecnologia e a mente humana.
 </p>
 
 ---
