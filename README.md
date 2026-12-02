@@ -1,58 +1,55 @@
-# Olá! 👋 Sou o Lucas Faria (@FariaDev)
+## Oi, eu sou o Lucas 👋
+
+Estudo Engenharia de Software no [Inatel](https://inatel.br), em Santa Rita do Sapucaí (MG).
+Gosto de fazer ferramentas pra estudar, mexer com agentes de IA e escrever sobre filosofia, neurociência e livros no [meu blog](https://fariablog.com).
+
+<sub>🇺🇸 Software Engineering student in Brazil. I build study tools, tinker with AI agents and write essays at [fariablog.com](https://fariablog.com).</sub>
+
+---
+
+### 🛠️ Coisas que eu fiz
+
+<a href="https://github.com/FariaDev/summa">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FariaDev/summa/main/docs/release-assets/v1.3.0/banner-readme-escuro.png">
+    <img src="https://raw.githubusercontent.com/FariaDev/summa/main/docs/release-assets/v1.3.0/banner-readme-claro.png" alt="Summa" width="100%">
+  </picture>
+</a>
+
+**[Summa](https://github.com/FariaDev/summa)**: meu app de estudo, com os PDFs de um lado e um tutor de IA do outro. Resolvo os exercícios à mão no Xournal++, clico em *Conferir* e o tutor corrige. Uso todo dia pra estudar Cálculo.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://minasguess.com.br"><img src="https://raw.githubusercontent.com/FariaDev/MinasGuess/main/public/brand/minasguess-og.png" alt="MinasGuess"></a>
+      <br>
+      <b><a href="https://github.com/FariaDev/MinasGuess">MinasGuess</a></b>: tipo um GeoGuessr do Sul de Minas. Aparece uma foto e você tenta adivinhar a cidade. Fizemos em equipe no Inatel e ganhamos alguns prêmios. <a href="https://minasguess.com.br">Jogar ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fariablog.com"><img src="https://raw.githubusercontent.com/FariaDev/fariablog/main/static/fariablog.webp" alt="Faria Blog"></a>
+      <br>
+      <b><a href="https://github.com/FariaDev/fariablog">Faria Blog</a></b>: onde eu escrevo, em português e inglês. Feito em Hugo, e a cena de fundo muda conforme a hora do dia. <a href="https://fariablog.com">Ler ↗</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🔭 Agora
+
+- Começando uma iniciação científica no Inatel sobre **agentes proativos** pra ajudar alunos de engenharia a organizar os estudos
+- Estudando como a IA muda o jeito que a gente aprende
+- Falo português e inglês
+
+### 🧰 Ferramentas
+
+<a href="#"><img src="https://skillicons.dev/icons?i=c,cpp,python,sqlite,html,css,linux,windows,apple,git,cloudflare" alt="C, C++, Python, SQLite, HTML, CSS, Linux, Windows, macOS, Git, Cloudflare"></a>
+
+E passo bastante tempo construindo coisas com **agentes de IA** (Claude Code, OpenCode etc.)
+
+---
 
 <p align="left">
-  Um estudante e desenvolvedor de 18 anos do Brasil, apaixonado por resolver problemas com código e explorar a interseção entre tecnologia e a mente humana.
-</p>
-
----
-
-### 🔭 Sobre Mim
-
--   🌱 Atualmente estudando Ciência da Computação e aprofundando meus conhecimentos em **Python, Cálculo e Estruturas de Dados**.
--   🧠 Meus interesses vão da filosofia de **Nietzsche** à física de **Feynman**, com um fascínio especial pelo potencial das **interfaces cérebro-computador (BCIs)**.
--   📚 Fora do código, você pode me encontrar lendo **Dostoevsky**, ouvindo de **jazz a metal**, ou tentando tocar bateria.
--   🎯 **Objetivo:** Construir uma carreira em **Machine Learning** e, futuramente, contribuir para o campo da **Neurociência Computacional**.
-
----
-
-### 🚀 Minhas Ferramentas e Tecnologias
-
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://gohugo.io/" target="_blank" rel="noreferrer">
-    <img src="https://api.iconify.design/logos-hugo.svg" alt="hugo" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-</p>
-
----
-
-### 📊 Minhas Estatísticas no GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FariaDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FariaDev&layout=compact&langs_count=7&theme=tokyonight"/>
-</p>
-
----
-
-### 📫 Fale Comigo
-
-<p align="left">
-  <a href="mailto:fariadev147@hotmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://linkedin.com/in/lucas-faria-264820218" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+  <a href="https://fariablog.com"><img src="https://img.shields.io/badge/fariablog.com-f3eee4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BCiAgPHJlY3QgeD0iMSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE2IiByeD0iMSIgZmlsbD0iIzc1MjkzOCIvPgogIDxwYXRoIGZpbGw9IiNmM2VlZTQiIGQ9Ik0zIDJoNHY1SDN6TTMgOWg0djVIM3oiLz4KICA8cGF0aCBmaWxsPSIjZWZkOWE4IiBkPSJtOSAyIDQgMXY0SDl6bTAgN2g0djRsLTQgMXoiLz4KPC9zdmc%2BCg%3D%3D" alt="fariablog.com"></a>
+  <a href="https://linkedin.com/in/lucas-faria-264820218"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:fariadev147@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"></a>
